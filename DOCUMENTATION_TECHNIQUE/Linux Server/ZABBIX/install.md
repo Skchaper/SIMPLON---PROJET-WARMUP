@@ -38,7 +38,7 @@ Sélectionnez « Packages Zabbix » puis choisissez la version de Zabbix, votre 
 
 Pour notre part, nous sommes parti sur l’installation de Zabbix 7.4, sur Debian 13 avec une base de données MySQL et Apache comme serveur web.  
 
-![chrome_GakbQZZ8gH.png](https://github.com/Skchaper/SIMPLON---PROJET-WARMUP/blob/main/DOCUMENTATION_TECHNIQUE/ZABBIX/screens/chrome_GakbQZZ8gH.png)
+![chrome_GakbQZZ8gH.png](https://github.com/Skchaper/SIMPLON---PROJET-WARMUP/blob/main/DOCUMENTATION_TECHNIQUE/Linux%20Server/ZABBIX/screens/chrome_GakbQZZ8gH.png)
 
 ### Récupérer le dépôt ZABBIX
 
@@ -112,7 +112,7 @@ L'URL par défaut de l'interface utilisateur de Zabbix lors de l'utilisation du 
 
 Passons maintenant à l’installation de l’agent 2 sur **SRV-DEB-DOCKER** par exemple, afin que des données commencent à remonter dans Zabbix. Retournez sur le site de Zabbix (https://www.zabbix.com/download_agents), puis allez dans « Packages Zabbix ». Sélectionnez les informations liées à votre distribution puis sélectionnez « Agent 2 » en composant :  
 
-![chrome_tfNY76vrw4.png](https://github.com/Skchaper/SIMPLON---PROJET-WARMUP/blob/main/DOCUMENTATION_TECHNIQUE/ZABBIX/screens/chrome_tfNY76vrw4.png)
+![chrome_tfNY76vrw4.png](https://github.com/Skchaper/SIMPLON---PROJET-WARMUP/blob/main/DOCUMENTATION_TECHNIQUE/Linux%20Server/ZABBIX/screens/chrome_tfNY76vrw4.png)
 
 Puis suivez les commandes de la page de ZABBIX :  
 
@@ -159,11 +159,11 @@ sudo nano /etc/zabbix/zabbix_agent2.conf
 
 Pour un agent passif cherchez la ligne Server= (CTRL + F dans nano) et remplacez l'IP par celle du serveur ZABBIX (ici, 10.0.0.12) :  
 
-![chrome_qL9ApSeltr.png](https://github.com/Skchaper/SIMPLON---PROJET-WARMUP/blob/main/DOCUMENTATION_TECHNIQUE/ZABBIX/screens/chrome_qL9ApSeltr.png)
+![chrome_qL9ApSeltr.png](https://github.com/Skchaper/SIMPLON---PROJET-WARMUP/blob/main/DOCUMENTATION_TECHNIQUE/Linux%20Server/ZABBIX/screens/chrome_qL9ApSeltr.png)
 
 Pour un agent actif cherchez la ligne ServerActive= (CTRL + F dans nano) et remplacez l'IP par celle du serveur ZABBIX (ici, 10.0.0.12) et le Hostname= par le nom d'hôte renseigné préalablement dans la partie interface Web de ZABBIX ([cf. USER_GUIDE.md de ZABBIX partie création d'un hôte], ici, SRV-DEB-DOCKER):  
 
-![chrome_i4Zxj7xTNG.png](https://github.com/Skchaper/SIMPLON---PROJET-WARMUP/blob/main/DOCUMENTATION_TECHNIQUE/ZABBIX/screens/chrome_i4Zxj7xTNG.png)
+![chrome_i4Zxj7xTNG.png](https://github.com/Skchaper/SIMPLON---PROJET-WARMUP/blob/main/DOCUMENTATION_TECHNIQUE/Linux%20Server/ZABBIX/screens/chrome_i4Zxj7xTNG.png)
 
 Enfin redémarrez le service pour qu'il charge la nouvelle configuration :  
 
@@ -174,7 +174,7 @@ sudo systemctl restart zabbix-agent2
 ### Installation sur un Windows Serveur 2022  
 
 Pour l'installation sur Windows Serveur 2022, toujours sur le site de ZABBIX (https://www.zabbix.com/download_agents), indiquez les informations sur l'image suivante :  
-![chrome_eX2iB2t2Az.png](https://github.com/Skchaper/SIMPLON---PROJET-WARMUP/blob/main/DOCUMENTATION_TECHNIQUE/ZABBIX/screens/chrome_eX2iB2t2Az.png)
+![chrome_eX2iB2t2Az.png](https://github.com/Skchaper/SIMPLON---PROJET-WARMUP/blob/main/DOCUMENTATION_TECHNIQUE/Linux%20Server/ZABBIX/screens/chrome_eX2iB2t2Az.png)
 
 Puis télécharger l'agent 1 ou l'agent 2 suivant le type de communication souhaitée entre l'agent et le serveur :  
 

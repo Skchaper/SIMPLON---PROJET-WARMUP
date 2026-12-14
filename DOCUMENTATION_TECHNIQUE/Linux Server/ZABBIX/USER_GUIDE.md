@@ -5,7 +5,7 @@
 
 Sur la page web d'administration ZABBIX, allez dans **Surveillance** puis dans **Hôtes** :  
 
-![chrome_WX6Tx2NdFQ.png](DOCUMENTATION_TECHNIQUE/Linux Server/ZABBIX/screens/chrome_WX6Tx2NdFQ.png)
+![chrome_WX6Tx2NdFQ.png](https://github.com/Skchaper/SIMPLON---PROJET-WARMUP/blob/main/DOCUMENTATION_TECHNIQUE/Linux%20Server/ZABBIX/screens/chrome_WX6Tx2NdFQ.png)
 
 Une fois arrivé sur la page principale des Hôtes, cliquez sur **Créer un hôte** : 
 

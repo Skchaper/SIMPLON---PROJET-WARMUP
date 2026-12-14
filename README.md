@@ -1,4 +1,4 @@
-<div align="center"><H1> Projet WARMUP - AIS - FONDAMENTAUX DES SYSTEMES ET RESEAUX  
+<div align="center"><H1> Projet WARMUP - AIS - FONDAMENTAUX DES SYSTEMES ET RESEAUX -  
 Organisation du projet WARMUP (2026)  
 </H1></div>
 
